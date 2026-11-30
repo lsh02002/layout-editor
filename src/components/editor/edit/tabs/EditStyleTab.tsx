@@ -240,6 +240,24 @@ function EditStyleTab({
         }}
       />
 
+      <EditSelectStyleFields
+        label="Overflow"
+        value={String(editContentStyle.overflow ?? "")}
+        options={[
+          { value: "", label: "설정 없음" },
+          { value: "visible", label: "Visible" },
+          { value: "hidden", label: "Hidden" },
+          { value: "scroll", label: "Scroll" },
+          { value: "auto", label: "Auto" },
+        ]}
+        onApply={(value) => {
+          const overflow =
+            value === "" ? undefined : (value as CSSProperties["overflow"]);
+          updateContentStyle("overflow", overflow);
+          onApply("contentStyle", "overflow", overflow);
+        }}
+      />
+
       <EditTextStyleFields
         label={isParentComponent ? "컨테이너 배경 이미지" : "배경 이미지"}
         colClassName="col-md-12"
