@@ -15,12 +15,12 @@ function EditCssTab({ value, onValueChange, onApply }: Props) {
       <CodeEditor
         data={value}
         setData={onValueChange}
-        placeholder={`& {
+        placeholder={`& button {
   background: #111;
   color: white;
 }
 
-&:hover {
+& button:hover {
   opacity: 0.9;
 }
 
