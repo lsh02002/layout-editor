@@ -258,6 +258,25 @@ function EditStyleTab({
         }}
       />
 
+      <EditSelectStyleFields
+        label="font family"
+        value={String(editContentStyle.fontFamily ?? "")}
+        options={[
+          { value: "", label: "설정 없음" },
+          { value: "Arial, sans-serif", label: "Arial" },
+          { value: "Helvetica, sans-serif", label: "Helvetica" },
+          { value: "Times New Roman, serif", label: "Times New Roman" },
+          { value: "Courier New, monospace", label: "Courier New" },
+          { value: "Georgia, serif", label: "Georgia" },
+        ]}
+        onApply={(value) => {
+          const fontFamily =
+            value === "" ? undefined : (value as CSSProperties["fontFamily"]);
+          updateContentStyle("fontFamily", fontFamily);
+          onApply("contentStyle", "fontFamily", fontFamily);
+        }}
+      />
+
       <EditTextStyleFields
         label={isParentComponent ? "컨테이너 배경 이미지" : "배경 이미지"}
         colClassName="col-md-12"
