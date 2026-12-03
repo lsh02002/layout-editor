@@ -24,7 +24,7 @@
         "width": "100%",
         "height": "100%",
         "minHeight": "100%",
-        "padding": "22px 250px",
+        "padding": "22px 20px",
         "backgroundColor": "#f3f4f6",
         "boxSizing": "border-box",
         "overflow": "hidden"
