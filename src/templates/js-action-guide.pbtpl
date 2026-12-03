@@ -1,0 +1,1732 @@
+{
+  "version": 1,
+  "templateType": "project",
+  "name": "JS Action 실전 가이드",
+  "createdAt": "2026-10-04T00:38:31.149086Z",
+  "components": [
+    {
+      "id": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c",
+      "name": "JS Action Guide Stage",
+      "type": "container",
+      "order": 0,
+      "props": {
+        "direction": "column",
+        "gap": 0,
+        "justifyContent": "flex-start",
+        "alignItems": "stretch"
+      },
+      "layout": {
+        "widthMode": "fill",
+        "positionParentId": null
+      },
+      "style": {
+        "width": "100%",
+        "minHeight": "760px",
+        "position": "relative",
+        "overflow": "hidden"
+      },
+      "children": [
+        {
+          "id": "bee74da5-27fd-443f-82c1-036ef6094ed1",
+          "name": "JS Action Guide 01",
+          "type": "container",
+          "order": 0,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "1",
+            "pointerEvents": "auto",
+            "zIndex": 2,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "c445dc6b-2490-4781-b69b-bf54033cfd03",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "01 · JS ACTION",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "ff148bca-39ee-42e6-81d4-1347ebf7ce25",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "JS Action은 “작은 인터랙션을 페이지 안에 붙이는 레이어”",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "b3d56d35-9d09-4813-b14b-32d7fb1e352d",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>이 앱의 JS Action은 컴포넌트 이벤트에서 실행됩니다.</strong></p><p>코드는 <code>event</code>, <code>element</code>, <code>component</code>, <code>builder</code>를 활용하고, 화면 제어는 DOM 직접 조작보다 <strong>builder API</strong>를 우선하는 것이 안전합니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "4177dd29-124b-44cd-ae3c-b9783bb03f7b",
+              "name": "Callout",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "추천 흐름  ·  이벤트 선택 → state 갱신 → builder로 UI 반영 → console로 검증",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "4fce11d9-d593-4aee-bf03-67102ba421d0",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 4,
+              "props": {
+                "value": "// 버튼의 click action\nconst count = builder.state.add('count', 1);\nbuilder.setText('counter-label', `클릭 ${count}회`);",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "57c7386d-1db6-4aaa-b3d3-ba3800c244d0",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 5,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "4c514985-7680-400e-b511-299cc61b0bbb",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "f78d92b3-5680-4a7f-901e-621fb39788a8",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"2\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2d329b64-5922-4591-a00a-64b2cbd37a21",
+          "name": "JS Action Guide 02",
+          "type": "container",
+          "order": 1,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "a28e5da2-8347-41b4-9b70-338fd72fa1b6",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "02 · EVENT",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "440cd3d4-6c98-45a9-90c7-06378f7a1c9d",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "먼저 “언제 실행할지”를 정확히 고르기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "01e0aabb-f7c1-4e39-ac5e-4348e476d67b",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>지원 이벤트:</strong> click · dblclick · mouseenter · mouseleave · focus · blur · input · change</p><p>버튼 동작은 <code>click</code>, 타이핑 즉시 반응은 <code>input</code>, 값 확정 후 반응은 <code>change</code>를 기본값으로 생각하면 쉽습니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "7039dec3-0141-4daf-a133-6dd3642e828d",
+              "name": "Callout",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "preventDefault / stopPropagation은 필요한 경우에만 켭니다. 무조건 켜면 폼·링크의 기본 동작을 막을 수 있습니다.",
+                "variant": "warning",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "20a6f869-02cc-43f1-a668-67a37eaa8fe7",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 4,
+              "props": {
+                "value": "// input: 타이핑할 때마다\nbuilder.state.set('query', event.target.value);\n\n// change: 선택/값이 확정됐을 때\nconsole.log('changed', event.target.value);",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "b90a6c33-d43d-4bd2-8309-b4e22f0c82d9",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 5,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "c0b7767e-970a-4e05-a49c-3b470f8cb019",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "1b64d6e5-1f0b-4531-b8ff-e3386b6ede9b",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"1\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"2\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "3a9560f2-2ed4-4d8f-8d1c-38ef43643155",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "ac44fdef-e03a-4de5-bd2b-d2ebb9470998",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"2\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "efa57abb-48be-4899-92db-3fc8a5147c71",
+          "name": "JS Action Guide 03",
+          "type": "container",
+          "order": 2,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "88c0b698-a71b-4790-b8bd-12f25465aa2e",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "03 · BUILDER API",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "92bc5684-849e-4499-a400-dfb6d3c24c56",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "DOM 대신 builder API를 중심으로 조작하기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "c4b6e592-82e9-4ce8-8423-492276aeb283",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>표시:</strong> show / hide / toggle / isVisible</p><p><strong>값:</strong> setValue / setText / setChecked / getChecked</p><p><strong>스타일:</strong> addClass / removeClass / hasClass / setStyle / setAttribute</p><p><strong>흐름:</strong> focus / blur / scrollTo / trigger / submit / reset / navigate / open</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "e2be4378-12d0-46d6-9feb-5e27c14a5c01",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 3,
+              "props": {
+                "value": "builder.show('result');\nbuilder.setText('status', '완료');\nbuilder.addClass('card', 'is-active');\nbuilder.setStyle('progress', 'width', '80%');",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "2acdf927-d5e6-4700-9d05-68010e59e608",
+              "name": "Callout",
+              "type": "alert",
+              "order": 4,
+              "props": {
+                "message": "컴포넌트 ID를 안정적인 계약처럼 사용하면 액션 코드를 읽고 유지보수하기 쉬워집니다.",
+                "variant": "success",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "7916fb68-d31d-4482-b918-ea54ed659add",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 5,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "4b7356e7-04dc-4180-bd33-a1e51b4fcd7f",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "7ac77a25-1e8b-42f5-8295-92ccae5ad20d",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"2\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "2bc9fe8f-2fcd-4106-b85b-db186c27785f",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "9cb43a70-515e-421a-a0df-0c35af8059bd",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"2\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fff43791-8189-4c53-b57b-980deba0ba1f",
+          "name": "JS Action Guide 04",
+          "type": "container",
+          "order": 3,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "19bd0b4a-8d90-4121-bbc6-c98f2ad6c40c",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "04 · STATE",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "19d232ed-fb04-4e0d-b35c-4fa9765f17b7",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "여러 액션이 공유하는 값은 builder.state에",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "e9a07baf-e64c-4720-be61-452582002aac",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><code>builder.state</code>는 액션 사이에서 공유할 값을 저장합니다. 화면 요소를 상태 저장소처럼 쓰지 말고, <strong>상태 → UI 반영</strong> 순서로 작성하세요.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "c1425f05-27bb-4ec5-a869-06ce16b43f88",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 3,
+              "props": {
+                "value": "builder.state.set('score', 0);\nconst score = builder.state.add('score', 10);\nconst open = builder.state.toggle('panelOpen');\nconst all = builder.state.all();",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "77686243-5a17-49c8-8978-24db14bea54d",
+              "name": "Callout",
+              "type": "alert",
+              "order": 4,
+              "props": {
+                "message": "get(key, fallback) · set · has · add · toggle · remove · reset · all 을 사용할 수 있습니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "40a7de55-a24f-4a2f-99d2-335c2973796e",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 5,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "c50563ac-22e3-4a26-b250-1d9e43e19c12",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "07754abb-3d99-4f7b-8835-6825ae39975f",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"2\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "b54041b2-6d95-45be-9f9f-01cde4f9424a",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "567baceb-e893-4bfd-808a-0f0499d2b58c",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"2\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "33757f87-7ecd-4874-af2a-d9bb97fb2f7a",
+          "name": "JS Action Guide 05",
+          "type": "container",
+          "order": 4,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "deb6d042-a82c-4f21-9fed-883ca3d6fe77",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "05 · LIVE EXAMPLE",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "79eb6f6a-47f2-47d3-969e-e835043488c3",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "Preview Mode에서 직접 눌러보는 예제",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "e2509c0a-663c-45e6-b87f-ae38e985748b",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>아래 버튼에는 실제 <code>click</code> JS Action이 연결되어 있습니다. 클릭 횟수는 state에 저장되고, 위 텍스트는 state binding으로 즉시 바뀝니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "46fa2302-3f64-43e4-9d1c-f2250af8695e",
+              "name": "Demo Status",
+              "type": "heading",
+              "order": 3,
+              "props": {
+                "text": "아직 실행 전",
+                "level": 3
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "28px",
+                "color": "#f8fafc",
+                "fontWeight": 700
+              },
+              "stateBindings": [
+                {
+                  "target": "text",
+                  "stateKey": "demoMessage"
+                }
+              ]
+            },
+            {
+              "id": "cfff393a-7cd9-4837-9f83-8fb39dceeb3a",
+              "name": "Run Demo",
+              "type": "button",
+              "order": 4,
+              "props": {
+                "title": "▶ JS Action 실행",
+                "disabled": false,
+                "action": {
+                  "type": "none",
+                  "payload": null
+                }
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "backgroundColor": "#2563eb",
+                "color": "#ffffff",
+                "borderRadius": "10px",
+                "fontWeight": 700,
+                "padding": "14px 18px"
+              },
+              "jsActions": [
+                {
+                  "id": "75cf2e23-e24e-416a-89be-0a80eb53bd09",
+                  "event": "click",
+                  "code": "const n = builder.state.add('demoCount', 1);\nbuilder.state.set('demoMessage', `실행 성공 · ${n}회`);\nconsole.log('demoCount', n);",
+                  "enabled": true,
+                  "stopPropagation": false,
+                  "preventDefault": false
+                }
+              ]
+            },
+            {
+              "id": "7b12c042-7c36-455c-b577-56fc0c43d3b3",
+              "name": "Reset Demo",
+              "type": "button",
+              "order": 5,
+              "props": {
+                "title": "초기화",
+                "disabled": false,
+                "action": {
+                  "type": "none",
+                  "payload": null
+                }
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "backgroundColor": "#334155",
+                "color": "#ffffff",
+                "borderRadius": "10px",
+                "padding": "12px"
+              },
+              "jsActions": [
+                {
+                  "id": "f9c98c6c-8057-4c93-b0b1-39f1f970e072",
+                  "event": "click",
+                  "code": "builder.state.set('demoCount', 0);\nbuilder.state.set('demoMessage', '아직 실행 전');",
+                  "enabled": true,
+                  "stopPropagation": false,
+                  "preventDefault": false
+                }
+              ]
+            },
+            {
+              "id": "70c8eb06-b6fc-4eab-b78e-58f59fe580f9",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 6,
+              "props": {
+                "value": "const n = builder.state.add('demoCount', 1);\nbuilder.state.set('demoMessage', `실행 성공 · ${n}회`);\nconsole.log('demoCount', n);",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "820b449e-4dad-4054-b032-0675fddb07aa",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 7,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "2a82060d-69c0-44c6-83a4-cdc0a33c5b82",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "f46066a3-77e5-4143-ba28-54e3e52c02fc",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"2\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "ad9aea87-5e9f-41ec-8493-e4247acb4fdd",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "2b57f1d8-caa5-40ff-ad5d-9e31af3d81a5",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"2\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5e485f91-f83b-4300-a19a-a1da0792c789",
+          "name": "JS Action Guide 06",
+          "type": "container",
+          "order": 5,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "382816da-59ef-4c05-85dd-1eff31c99cd6",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "06 · SLIDES",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "c5d81f9e-d735-41dc-b317-16d8ddbbebb6",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "프레젠테이션 흐름도 JS Action으로 연결",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "3115a15e-7463-45c1-8f5f-e9b67f912788",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>페이지 안 인터랙션이 끝나면 슬라이드 이동 API로 다음 단계에 연결할 수 있습니다. 퀴즈, 튜토리얼, 온보딩 같은 흐름에 특히 유용합니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "18px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "eac043a6-9ac2-4a4a-b7ab-ad2a21b64617",
+              "name": "Code",
+              "type": "codeEditor",
+              "order": 3,
+              "props": {
+                "value": "// 다음 / 이전\nbuilder.nextSlide();\nbuilder.prevSlide();\n\n// 특정 슬라이드로 이동\nbuilder.goToSlide(3);",
+                "language": "javascript",
+                "readOnly": true
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "minHeight": "150px",
+                "border": "1px solid #334155",
+                "borderRadius": "10px",
+                "backgroundColor": "#020617"
+              }
+            },
+            {
+              "id": "822f9723-6716-488e-881f-33921dfe3853",
+              "name": "Callout",
+              "type": "alert",
+              "order": 4,
+              "props": {
+                "message": "한 액션에 모든 로직을 몰아넣기보다, 각 슬라이드가 필요한 상태만 읽고 쓰도록 나누세요.",
+                "variant": "success",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "d1471481-fa5e-426b-8c70-e55e6ea80797",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 5,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "da231c5f-42e8-4b3e-9119-adfd9df72fee",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "84913705-91f0-440b-8380-3e2ab1462e48",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"2\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "477c32b4-2467-43d4-a7ae-5bf3db37e6cb",
+                  "name": "다음 →",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "54cd5f0d-d35e-4ae5-b21f-dfc8c8da951c",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"2\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5d80d3a6-681e-4901-a0a9-241f8b6b9f6a",
+          "name": "JS Action Guide 07",
+          "type": "container",
+          "order": 6,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "f2eed0c2-9083-4ff1-b4fd-30d0acc5337c"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "34px 42px",
+            "borderRadius": "0px",
+            "backgroundColor": "#0f172a",
+            "color": "#e2e8f0",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "a8751a28-82e3-4061-a249-bdd590341bfc",
+              "name": "Section",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "07 · CHECKLIST",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "14px",
+                "color": "#38bdf8",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "ea22ec65-797e-499d-8d2c-331aadbd3a4a",
+              "name": "Title",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "좋은 JS Action의 7가지 규칙",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "fontSize": "38px",
+                "color": "#ffffff",
+                "fontWeight": 700,
+                "lineHeight": 1.15
+              }
+            },
+            {
+              "id": "feac6cf8-7f0a-469b-a8a6-c62abd471049",
+              "name": "Body",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>1.</strong> 이벤트 하나에 책임 하나</p><p><strong>2.</strong> 공유 값은 builder.state</p><p><strong>3.</strong> DOM 직접 조작보다 builder API</p><p><strong>4.</strong> 컴포넌트 ID는 의미 있게 관리</p><p><strong>5.</strong> preventDefault / stopPropagation은 최소화</p><p><strong>6.</strong> console로 입력값과 state를 먼저 확인</p><p><strong>7.</strong> 긴 코드는 상태 갱신 → UI 반영 → 이동 순으로 읽히게 작성</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "fontSize": "19px",
+                "color": "#cbd5e1",
+                "lineHeight": 1.55
+              }
+            },
+            {
+              "id": "ca937b4d-2b1f-465b-9aaa-6732af1fdb35",
+              "name": "Callout",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "핵심: “이벤트에서 상태를 바꾸고, builder로 화면을 반영한다.” 이 패턴만 일관되게 지켜도 액션이 훨씬 관리하기 쉬워집니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "padding": "12px"
+              }
+            },
+            {
+              "id": "34a8ed13-a2be-4c09-b5ba-8f564800feb5",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "ac626ed7-1b5d-43fa-b571-e92c57b01629",
+                  "name": "← 이전",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "bf19408c-e397-4964-acf8-c69681e2e8fc",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"0\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"1\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"2\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "37e02dba-72dd-48e7-ab72-5e662ce5cb83",
+                  "name": "처음으로",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "처음으로",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "none",
+                    "borderRadius": "8px",
+                    "padding": "9px 16px",
+                    "fontWeight": 700
+                  },
+                  "jsActions": [
+                    {
+                      "id": "e5d4ce31-ebd5-45a0-8868-16a790349d45",
+                      "event": "click",
+                      "code": "builder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"opacity\", \"1\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"pointer-events\", \"auto\");\nbuilder.setStyle(\"bee74da5-27fd-443f-82c1-036ef6094ed1\", \"z-index\", \"2\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"opacity\", \"0\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"2d329b64-5922-4591-a00a-64b2cbd37a21\", \"z-index\", \"1\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"opacity\", \"0\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"efa57abb-48be-4899-92db-3fc8a5147c71\", \"z-index\", \"1\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"opacity\", \"0\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"fff43791-8189-4c53-b57b-980deba0ba1f\", \"z-index\", \"1\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"opacity\", \"0\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"33757f87-7ecd-4874-af2a-d9bb97fb2f7a\", \"z-index\", \"1\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"opacity\", \"0\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5e485f91-f83b-4300-a19a-a1da0792c789\", \"z-index\", \"1\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"opacity\", \"0\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"pointer-events\", \"none\");\nbuilder.setStyle(\"5d80d3a6-681e-4901-a0a9-241f8b6b9f6a\", \"z-index\", \"1\");",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
