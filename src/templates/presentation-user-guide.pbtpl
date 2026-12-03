@@ -1,0 +1,3286 @@
+{
+  "version": 1,
+  "templateType": "project",
+  "name": "프레젠테이션 앱 유저 가이드",
+  "createdAt": "2026-09-17T09:37:11.094Z",
+  "components": [
+    {
+      "id": "presentation-guide-stage",
+      "name": "Guide Stage",
+      "type": "container",
+      "order": 0,
+      "props": {
+        "direction": "column",
+        "gap": 0,
+        "justifyContent": "flex-start",
+        "alignItems": "stretch"
+      },
+      "layout": {
+        "widthMode": "fill",
+        "positionParentId": null
+      },
+      "style": {
+        "width": "100%",
+        "minHeight": "760px",
+        "position": "relative",
+        "overflow": "hidden"
+      },
+      "children": [
+        {
+          "id": "c55b73d7-3a7f-4ef9-8b56-caf233f3c929",
+          "name": "Guide 01",
+          "type": "container",
+          "order": 0,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "1",
+            "pointerEvents": "auto",
+            "zIndex": 2,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "0120d1af-b083-4239-b667-dd89000104df",
+              "name": "Section 1",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 01",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "f1655bfb-26a2-4434-8c77-1e284a9ac507",
+              "name": "Title 1",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "프레젠테이션 빌더 사용 설명서(프레젠테이션 앱 버전)",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "38px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "00544293-cfdc-4384-a937-57d6dec8cb75",
+              "name": "Body 1",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>컴포넌트를 배치하고, 스타일을 편집하고, JavaScript 인터랙션까지 연결하는 프레젠테이션 제작 앱입니다.</strong></p><p>이 설명서 역시 이 앱의 프로젝트 형식으로 만들어졌습니다. Preview Mode에서 아래 버튼을 눌러 직접 이동해 보세요.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "b92badad-b0ae-4dec-969e-8c9a523e7463",
+              "name": "Tip 1",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "이 파일을 복사해서 컴포넌트 구조와 jsActions를 직접 살펴보는 것도 좋은 학습 방법입니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "3f9efdd1-70ad-49d5-84e7-fe77b21a6755",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "b16cc4b9-2410-4825-a3b1-0ed818753e38",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "59b585ef-84a2-4cd8-bb04-73c80657ecba",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 1;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "02456425-8f5e-4b80-956e-0e9544e30d88",
+              "name": "Badge",
+              "type": "badge",
+              "order": 5,
+              "props": {
+                "text": "New",
+                "variant": "danger"
+              },
+              "style": {
+                "display": "inline-block"
+              },
+              "layout": {
+                "widthMode": "fixed",
+                "width": 50,
+                "heightMode": "fixed",
+                "height": 40,
+                "position": "absolute",
+                "x": 550,
+                "y": -20,
+                "positionParentId": "f1655bfb-26a2-4434-8c77-1e284a9ac507"
+              }
+            }
+          ]
+        },
+        {
+          "id": "90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1",
+          "name": "Guide 02",
+          "type": "container",
+          "order": 1,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "cb02cd4e-fbac-49b9-8eda-432336046971",
+              "name": "Section 2",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 02",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "de5b2373-dd7a-4ab9-8b4e-26d489d0ffd7",
+              "name": "Title 2",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "화면 구성 이해하기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "91df2309-b238-43df-96d4-8c4c433f678d",
+              "name": "Body 2",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>Canvas</strong> — 현재 슬라이드를 편집하고 배치하는 작업 영역</p><p><strong>Component Tree</strong> — 슬라이드와 자식 컴포넌트의 계층 구조 확인</p><p><strong>Editor</strong> — 선택한 컴포넌트의 Layout, Style, Props, X/Y 등을 수정</p><p><strong>BuilderConsole</strong> — 실행 중 log, warn, error 메시지를 확인</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "963a7aff-4d62-46be-8529-47fc3e958326",
+              "name": "Tip 2",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "컴포넌트를 먼저 선택한 뒤 오른쪽 Editor에서 값을 변경하는 것이 기본 편집 흐름입니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "d69e2c9b-b3de-4563-9874-39442e260159",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "05cae5ed-6369-41dd-8255-1aa13722f685",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "e5dde7d2-25c4-42bc-bcaa-3d61247e0a5a",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 0;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "978b7071-7629-4a76-b28c-6e032f2e429a",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "975b2c3b-3530-4029-a062-5759925d5241",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 2;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1",
+          "name": "Guide 03",
+          "type": "container",
+          "order": 2,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "d91c0fcf-73d4-460e-a857-720a4280dc06",
+              "name": "Section 3",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 03",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "f402c9ab-56f2-4265-a417-6cc01280aac9",
+              "name": "Title 3",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "새 프로젝트 시작",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "5a109f9b-b7b3-47a4-98dc-09af906ea967",
+              "name": "Body 3",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>New Project</strong>를 실행하면 완전히 비어 있는 프로젝트에서 시작합니다.</p><p>새 프로젝트에는 기본 슬라이드가 자동 생성되지 않습니다. 먼저 루트 레이아웃 컴포넌트를 추가해 첫 슬라이드를 만드세요.</p><p>프로젝트 이름은 작업 내용을 알아보기 쉽게 지정하는 것을 권장합니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "80383faa-3db4-47c4-9ee3-980c209b1043",
+              "name": "Tip 3",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "새 프로젝트를 만들기 전에 현재 작업을 .pbtpl로 내보내 두면 안전합니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "2fd6b74c-248f-4397-b247-9b2573d84d39",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "7f54d23a-15f9-4121-829a-5ca3af0b5482",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "9614a4e6-af69-4f8b-8927-f4543ca2d896",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 1;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "10e089e2-4f4a-423c-abb6-4031a0cd2656",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "a75f5bfd-a44c-446b-bb4e-95c9c8b2e6c1",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 3;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "21d62fa8-0415-4ead-a121-454279ab9723",
+          "name": "Guide 04",
+          "type": "container",
+          "order": 3,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "4bebf2bc-2c70-473b-b501-95d0e9544239",
+              "name": "Section 4",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 04",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "1b69eed8-bf2c-4ce4-99be-6cdee0ce1220",
+              "name": "Title 4",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "슬라이드 만들기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "93d60bd4-982d-4eb3-9bc8-f7f1a4fe72d3",
+              "name": "Body 4",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>프로젝트의 <strong>최상위 Layout Container 하나가 슬라이드 한 장</strong>으로 동작합니다.</p><p>루트에서 사용할 수 있는 레이아웃 유형은 <strong>Container · Flex · Grid · Form</strong>입니다.</p><p>Heading, Button, Image 같은 일반 컴포넌트는 루트가 아니라 슬라이드 내부에 추가합니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "e90ad8d8-f169-4712-8f92-6688f8ba68bb",
+              "name": "Tip 4",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "슬라이드의 기본 작업 크기는 960 × 540입니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "cf177e53-bb00-4e54-afc7-0e6c0ead8f18",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "11ca244e-c7c5-4b15-85f3-df44a3029e78",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "fd2b006f-081c-4d7f-a4ef-d05f30c512ca",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 2;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "d4ac9820-1fc9-46cd-a07d-abc12275eb1c",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "2ff4bc2e-b8bc-4b6e-8480-d019f86a70fb",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 4;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f4a7039d-cce1-4b64-bc13-1851c41621a6",
+          "name": "Guide 05",
+          "type": "container",
+          "order": 4,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "5bcaf896-1db6-4be3-a00d-851582843547",
+              "name": "Section 5",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 05",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "66d03324-0fd3-4bc4-91ba-b40e2c3f3e89",
+              "name": "Title 5",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "컴포넌트 추가와 계층 구조",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "7d88cd99-2576-42ac-a427-307063069da1",
+              "name": "Body 5",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>슬라이드 안에 Heading, Quill/Text, Button, Image, Form/Input 등 필요한 요소를 추가합니다.</p><p>Container, Flex, Grid 안에 다른 컴포넌트를 넣어 구조를 만들 수 있습니다.</p><p>Component Tree에서 부모와 자식 관계를 확인하면 복잡한 화면도 쉽게 관리할 수 있습니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "73577ce8-3145-4efd-a3f6-684ec258910b",
+              "name": "Tip 5",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "화면을 먼저 큰 레이아웃 영역으로 나눈 다음 세부 컴포넌트를 넣으면 편집이 편합니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "8107b0db-defb-4bf0-b62f-999842745a64",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "a792c960-b0d3-4f42-aee3-751448f103f0",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "acd68aa7-cb38-44bc-a478-3616c2468b1b",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 3;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "e6b3129a-1c9f-4c91-9eda-a8d4039cbf0c",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "675d87a1-732b-4cad-9f81-bb1e506f7eea",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 5;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "19ee3d0f-8798-4d6a-8db9-e8c816268852",
+          "name": "Guide 06",
+          "type": "container",
+          "order": 5,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "0a8eb79b-c2a0-46b7-bf79-8ce263b1c052",
+              "name": "Section 6",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 06",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "3763b9b4-4f49-4a34-9e17-39d3e42c2a7e",
+              "name": "Title 6",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "Flex · Grid 레이아웃",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "86e5cf53-aad3-4ddf-a879-410ebaca87e5",
+              "name": "Body 6",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>Flex</strong> — 가로/세로 방향으로 컴포넌트를 정렬할 때 사용</p><p><strong>Grid</strong> — 행과 열 기반의 규칙적인 배치에 사용</p><p>gap, justifyContent, alignItems 등의 값을 이용해 간격과 정렬을 조절할 수 있습니다.</p><p>일반적인 화면 구성은 레이아웃 모드를 우선 사용하면 유지보수가 쉽습니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "123b9188-4b79-4801-b92a-7bdf589e423e",
+              "name": "Tip 6",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "자유배치가 꼭 필요한 요소만 Absolute로 전환하는 방식이 안정적입니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "dd5df045-75dc-4b63-9aeb-a3577cbbed88",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "e0d7fe18-7997-4d5e-9eb1-a0f7f44deb77",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "bb440cdd-d79a-4ab6-9215-def92462e89d",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 4;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "468f8cc9-ea18-4586-bed4-5f2762ffe918",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "746115a4-4f89-4982-b9bb-d803a2bf019b",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 6;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e40ab4fc-050c-4094-ada1-ac01cbbb9f33",
+          "name": "Guide 07",
+          "type": "container",
+          "order": 6,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "fdfe79b4-ff2d-4dd4-870d-18468072cb87",
+              "name": "Section 7",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 07",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "6c97797e-d936-428d-ad30-d8674c25f7af",
+              "name": "Title 7",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "자유배치 모드",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "7a258295-1ef3-4a2f-8ccb-bd5472588371",
+              "name": "Body 7",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>컴포넌트의 position을 <strong>absolute</strong>로 설정하면 자유배치할 수 있습니다.</p><p>오른쪽 Editor의 <strong>X / Y</strong> 값으로 정확한 위치를 입력하거나 이동 핸들을 마우스로 드래그할 수 있습니다.</p><p>Fixed Width / Height를 사용하는 컴포넌트는 선택 상태에서 크기 조절 핸들로 리사이즈할 수 있습니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "22a286fc-15ae-4a74-8d23-0ee9169e3753",
+              "name": "Tip 7",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "자유배치 위치는 positionParentId로 지정된 부모의 좌표계를 기준으로 합니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "35a0586c-35a9-45a8-b5ee-74e4489b9755",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "16060ace-a684-453b-a7a2-4bfa03252b4d",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "168544b5-d419-498b-9946-89a7707eb826",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 5;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "57553845-27c9-4864-91eb-78d59269f152",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "706d0599-fb3e-4223-a7f1-72608ba0c323",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 7;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ef982ff3-0a24-4afe-9b3c-de6d19ccb67c",
+          "name": "Guide 08",
+          "type": "container",
+          "order": 7,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "2f538081-c1e2-4c47-942b-6c23c08b3cac",
+              "name": "Section 8",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 08",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "2988b36b-75ca-4322-a9fd-afeaed911527",
+              "name": "Title 8",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "크기와 스타일 편집",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "3120abe7-e25d-485f-9b91-31d78eaf44ac",
+              "name": "Body 8",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>Layout에서 Width/Height 모드와 크기를 설정하고 Style/Content Style에서 시각 요소를 조절합니다.</p><p>배경색, 글자색, padding, border, borderRadius, 정렬 등을 조합해 슬라이드 디자인을 구성할 수 있습니다.</p><p>Heading과 본문은 크기 차이를 충분히 주면 프레젠테이션 가독성이 좋아집니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "32b46350-ad59-4504-9ce5-640655c260cf",
+              "name": "Tip 8",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "960 × 540 화면 안에서 Preview 결과를 자주 확인하면서 조절하세요.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "99d2255d-4575-4d0d-ae53-70fe8a7bbef7",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "082ef268-0efb-4b10-b1d9-980ee3248296",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "7be1dd6a-db3c-4ad1-804a-e58f9a0347b5",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 6;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "8ca70869-1af4-4a66-89cc-a4c23d37e145",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "c318211b-e7c5-4940-8d60-c74ef6133ce2",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 8;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ded0efcf-e5a7-4105-942e-b7c4a58157ca",
+          "name": "Guide 09",
+          "type": "container",
+          "order": 8,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "fc116e47-f3a3-468f-a765-ac5250427d83",
+              "name": "Section 9",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 09",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "66d48d13-cd7a-479b-8157-c98ea6a57447",
+              "name": "Title 9",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "Preview Mode",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "9e26356e-3204-4b09-b05f-1b48c7c480b3",
+              "name": "Body 9",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>Preview Mode</strong>는 편집용 선택선과 도구를 숨기고 실제 실행 결과를 확인하는 모드입니다.</p><p>버튼 이벤트, 슬라이드 이동, 입력 이벤트 등 사용자 인터랙션을 여기서 테스트합니다.</p><p>Preview와 Edit를 오가면서 디자인과 동작을 함께 점검하세요.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "07436fa6-8064-4f2d-a13a-fe87743d83f9",
+              "name": "Tip 9",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "Preview에서 정상인데 Edit에서 다르게 보인다면 position, left/top, 부모 좌표계 스타일을 확인하세요.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "169fdc43-27f3-4738-a4b7-7006a4e7399f",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "5cd322ed-39be-41a4-b635-32a0c2435abf",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "eacc03f2-5901-45c2-a227-c83e583fc935",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 7;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "ee108609-616c-447c-8d2d-100e11e9dd85",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "2f9a14f6-43d5-4d77-9393-f852875e0754",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 9;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6254249b-2ed6-49bc-ae62-02f6cca60a8d",
+          "name": "Guide 10",
+          "type": "container",
+          "order": 9,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "e578eead-8489-4110-a836-c6e1655fd43c",
+              "name": "Section 10",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 10",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "ed704b96-36d7-493a-ac1c-44c0d8408b26",
+              "name": "Title 10",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "jsActions로 이벤트 연결",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "dc7eb936-4b37-40ad-bb8b-032817b81588",
+              "name": "Body 10",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>컴포넌트에는 <strong>jsActions</strong>를 추가해 동작을 연결할 수 있습니다.</p><p>지원 이벤트 예: click, dblclick, mouseenter, mouseleave, focus, blur, input, change</p><p>각 Action에는 실행할 JavaScript 코드와 enabled, stopPropagation, preventDefault 등의 설정이 들어갑니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "8dfff5fa-acc0-4e8b-a766-b005f2d4feab",
+              "name": "Tip 10",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "이 설명서의 이전/다음 버튼도 click jsAction으로 슬라이드를 이동합니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "e4d16463-a34c-483f-9677-1c9c07ec779b",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "8cbcca51-ae05-40b2-a752-4c0216fffe3f",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "bcc1860c-020b-41e4-b817-71ca35717684",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 8;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "4327b68f-35a8-44bb-9704-0a226fabf814",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "4df4d82c-ec8c-44ca-8395-94bbebe2ab74",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 10;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "27758624-6c55-4a0c-a9dc-ee415fab22eb",
+          "name": "Guide 11",
+          "type": "container",
+          "order": 10,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "a87f061c-1656-48b0-a5e2-ae122c0267c4",
+              "name": "Section 11",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 11",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "ecf24999-adc7-4320-aa89-2de743c561cc",
+              "name": "Title 11",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "Builder API 사용",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "5a84a78d-dbb4-419d-b3d0-29ec8b9a976a",
+              "name": "Body 11",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>JavaScript Action 안에서는 Builder API를 이용해 프레젠테이션을 제어할 수 있습니다.</p><p><strong>builder.nextSlide();</strong> — 다음 슬라이드</p><p><strong>builder.prevSlide();</strong> — 이전 슬라이드</p><p><strong>builder.goToSlide(3);</strong> — 지정한 슬라이드로 이동</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "0b9db3fa-1c93-4e28-aea7-afbb7a9fae2a",
+              "name": "Tip 11",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "goToSlide의 슬라이드 번호는 사용자 기준으로 1부터 시작하도록 구성되어 있습니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "567e3a9a-839e-4f59-9907-1d5eaab2329b",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "6f6c3bd7-8052-489b-8de9-3be9697899fe",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "097806ba-9c18-4e2e-b641-b7b898f1f4b0",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 9;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "166a0749-3aa0-4145-a7bd-5236e5ba508a",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "c5505605-9750-424c-878f-87eeece5acb6",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 11;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1cfe3b78-c36a-4827-83e4-758dd4fafd57",
+          "name": "Guide 12",
+          "type": "container",
+          "order": 11,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "3f36d77d-3fb8-416e-a0db-ebc78ff73051",
+              "name": "Section 12",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 12",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "58628573-e51c-4437-bff6-36983a737d6c",
+              "name": "Title 12",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "Component Code",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "d3caaa79-ea73-401a-83c6-d25ece089cec",
+              "name": "Body 12",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>Component Code</strong>에서는 프로젝트 안의 컴포넌트별 JavaScript Action을 한곳에서 확인하고 편집할 수 있습니다.</p><p>어떤 버튼이나 입력 요소에 코드가 연결되어 있는지 찾을 때 특히 유용합니다.</p><p>코드를 수정한 뒤 Preview Mode에서 실제 동작을 확인하세요.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "5d671514-160a-4440-99ed-0df7360dd6d0",
+              "name": "Tip 12",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "이 설명서의 Navigation 버튼을 찾아 builder.nextSlide() 코드를 직접 확인해 보세요.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "2868177b-5185-4c31-9c82-d24015a6716a",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "3ebb5727-fa6f-4380-9c1e-faeec78565e9",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "d302ddf9-6c3b-40be-8f14-4eb956cf6288",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 10;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "a7bea6ab-fda1-4d3b-98a2-52c50343bee0",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "d2ec9dea-ca1e-427d-baeb-41198f753084",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 12;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fa8726b6-6ef9-4440-95d1-4b864dd3cbef",
+          "name": "Guide 13",
+          "type": "container",
+          "order": 12,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "2d336270-80a4-4997-b646-ddf10581543a",
+              "name": "Section 13",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 13",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "23ae688c-2d98-48e1-850e-967c8264dc19",
+              "name": "Title 13",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "BuilderConsole",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "f4d54096-b1d2-4c50-b947-7d7c7963ad73",
+              "name": "Body 13",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>BuilderConsole</strong>은 실행 중 발생한 메시지를 아래쪽에 누적해서 보여줍니다.</p><p>log는 일반 정보, warn은 경고, error는 오류 확인에 사용할 수 있습니다.</p><p>JavaScript Action을 작성할 때 값의 흐름이나 오류 원인을 확인하는 디버깅 창으로 활용하세요.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "62665f45-f743-4724-824d-409d51001fd4",
+              "name": "Tip 13",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "인터랙션이 동작하지 않을 때는 먼저 Console에 오류가 있는지 확인하는 습관이 좋습니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "4f422464-5463-45f5-8dd6-d354047ef883",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "1129d401-94a6-433b-887b-b9ac16a6ed83",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "63bbe358-850b-4752-b6cd-0cc7208171b2",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 11;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "57eb68f4-4836-433e-8ae6-8b2c38873f07",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "314e4c4a-56ef-492b-83d8-68d84914ae4b",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 13;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3abdcc68-ae90-4994-b277-eab3d9e0c749",
+          "name": "Guide 14",
+          "type": "container",
+          "order": 13,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "46e58fb2-8f3f-4844-9e07-5c49a3a8a999",
+              "name": "Section 14",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 14",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "cf58a403-f99d-42a2-8d52-1281659da369",
+              "name": "Title 14",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": ".pbtpl 저장과 불러오기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "cedb1a3f-60e9-4147-8a13-5382c67b6bbb",
+              "name": "Body 14",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p>프로젝트는 <strong>.pbtpl</strong> 템플릿 파일로 내보내고 다시 불러올 수 있습니다.</p><p>슬라이드, 컴포넌트 구조, Layout, Style, Props, jsActions를 함께 보관하는 프로젝트 단위 포맷입니다.</p><p>완성된 프로젝트뿐 아니라 자주 쓰는 디자인이나 튜토리얼을 템플릿으로 보관할 수도 있습니다.</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "50ca31b8-5557-41bf-8757-881df53cf4e8",
+              "name": "Tip 14",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "이 app-user-guide.pbtpl 자체가 실제 Import 가능한 설명서 프로젝트입니다.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "dcca66a9-7341-4080-a73e-5318fe0d5d26",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "5023e65e-7c26-4035-a2da-7bbc0faad7b3",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "6dd0098f-adda-442f-8059-cfdd1acd2cb9",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 12;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "b915ca3f-35ee-4a75-b64f-9684fc35c6dd",
+                  "name": "Next",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "다음 →",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "9badd44b-76fa-4fc0-a100-7e80c12abe7f",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 14;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e7a9d483-6733-405d-b819-2b7657395c06",
+          "name": "Guide 15",
+          "type": "container",
+          "order": 14,
+          "props": {
+            "direction": "column",
+            "gap": 14,
+            "justifyContent": "flex-start",
+            "alignItems": "stretch",
+            "presentationSlide": true
+          },
+          "layout": {
+            "widthMode": "fill",
+            "position": "absolute",
+            "x": 0,
+            "y": 0,
+            "positionParentId": "presentation-guide-stage"
+          },
+          "style": {
+            "width": "100%",
+            "minHeight": "760px",
+            "padding": "30px 38px",
+            "borderRadius": "0px",            
+            "backgroundColor": "#ffffff",
+            "color": "#0f172a",
+            "overflow": "hidden",
+            "boxSizing": "border-box",
+            "opacity": "0",
+            "pointerEvents": "none",
+            "zIndex": 1,
+            "transition": "opacity 0.22s ease"
+          },
+          "children": [
+            {
+              "id": "f7d201d9-d168-4ead-9be1-742a590123df",
+              "name": "Section 15",
+              "type": "heading",
+              "order": 0,
+              "props": {
+                "text": "USER GUIDE · 15",
+                "level": 4
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "14px",
+                "color": "#2563eb",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "eeb990dd-ba66-4a5f-88a8-487443d22371",
+              "name": "Title 15",
+              "type": "heading",
+              "order": 1,
+              "props": {
+                "text": "첫 작품 만들기",
+                "level": 1
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "34px",
+                "color": "#0f172a",
+                "fontWeight": 700
+              }
+            },
+            {
+              "id": "8c02e621-48c2-4413-8dec-6be160ff8bf1",
+              "name": "Body 15",
+              "type": "quill",
+              "order": 2,
+              "props": {
+                "value": "<p><strong>1.</strong> New Project로 빈 프로젝트 생성</p><p><strong>2.</strong> Container를 추가해 첫 슬라이드 생성</p><p><strong>3.</strong> Heading과 Button 추가</p><p><strong>4.</strong> 두 번째 슬라이드 생성</p><p><strong>5.</strong> 첫 슬라이드 버튼의 click Action에 builder.nextSlide(); 입력</p><p><strong>6.</strong> Preview Mode에서 버튼을 눌러 이동 확인</p>",
+                "placeholder": "본문을 입력하세요.",
+                "disabled": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              },
+              "contentStyle": {
+                "textAlign": "left",
+                "fontSize": "17px",
+                "color": "#334155",
+                "lineHeight": "1.6"
+              }
+            },
+            {
+              "id": "91ec8b4d-4580-4485-a8e9-2fe2013286a0",
+              "name": "Tip 15",
+              "type": "alert",
+              "order": 3,
+              "props": {
+                "message": "설명서를 다 봤다면 처음으로 돌아가거나 이 프로젝트를 Edit Mode에서 직접 분해해 보세요.",
+                "variant": "info",
+                "dismissible": false
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%"
+              }
+            },
+            {
+              "id": "467a321a-5dbb-4a5a-8eb1-856e384df775",
+              "name": "Navigation",
+              "type": "flex",
+              "order": 4,
+              "props": {
+                "direction": "row",
+                "gap": 12,
+                "justifyContent": "space-between",
+                "alignItems": "center"
+              },
+              "layout": {
+                "widthMode": "fill",
+                "positionParentId": null
+              },
+              "style": {
+                "width": "100%",
+                "marginTop": "auto"
+              },
+              "children": [
+                {
+                  "id": "d5570d25-b03a-4bd9-a669-c70b53a43219",
+                  "name": "Previous",
+                  "type": "button",
+                  "order": 0,
+                  "props": {
+                    "title": "← 이전",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "9d5b68e4-0ccd-4ff8-904a-adfa3de6bfac",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 13;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                },
+                {
+                  "id": "428683fd-4e0b-42ca-aa3d-660d63d21cf4",
+                  "name": "Back to Start",
+                  "type": "button",
+                  "order": 1,
+                  "props": {
+                    "title": "처음으로",
+                    "disabled": false,
+                    "action": {
+                      "type": "none",
+                      "payload": null
+                    }
+                  },
+                  "layout": {
+                    "widthMode": "auto",
+                    "positionParentId": null
+                  },
+                  "style": {
+                    "width": "auto"
+                  },
+                  "contentStyle": {
+                    "backgroundColor": "#2563eb",
+                    "color": "#ffffff",
+                    "border": "1px solid #1d4ed8",
+                    "borderRadius": "8px",
+                    "fontWeight": 700,
+                    "padding": "9px 16px"
+                  },
+                  "jsActions": [
+                    {
+                      "id": "2319c161-313a-4a56-9979-18893ecf9680",
+                      "event": "click",
+                      "code": "(() => {\n  const slideIds = [\"c55b73d7-3a7f-4ef9-8b56-caf233f3c929\", \"90070f1a-6a9d-4ab2-b1aa-2c0dc518e3a1\", \"b8158d6d-c0ea-451d-bf63-8cb35bfcf4e1\", \"21d62fa8-0415-4ead-a121-454279ab9723\", \"f4a7039d-cce1-4b64-bc13-1851c41621a6\", \"19ee3d0f-8798-4d6a-8db9-e8c816268852\", \"e40ab4fc-050c-4094-ada1-ac01cbbb9f33\", \"ef982ff3-0a24-4afe-9b3c-de6d19ccb67c\", \"ded0efcf-e5a7-4105-942e-b7c4a58157ca\", \"6254249b-2ed6-49bc-ae62-02f6cca60a8d\", \"27758624-6c55-4a0c-a9dc-ee415fab22eb\", \"1cfe3b78-c36a-4827-83e4-758dd4fafd57\", \"fa8726b6-6ef9-4440-95d1-4b864dd3cbef\", \"3abdcc68-ae90-4994-b277-eab3d9e0c749\", \"e7a9d483-6733-405d-b819-2b7657395c06\"];\n  slideIds.forEach((id, i) => {\n    const active = i === 0;\n    builder.setStyle(id, \"opacity\", active ? \"1\" : \"0\");\n    builder.setStyle(id, \"pointer-events\", active ? \"auto\" : \"none\");\n    builder.setStyle(id, \"z-index\", active ? \"2\" : \"1\");\n  });\n})();",
+                      "enabled": true,
+                      "stopPropagation": false,
+                      "preventDefault": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
