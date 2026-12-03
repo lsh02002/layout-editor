@@ -1150,7 +1150,7 @@
               "type": "codeEditor",
               "order": 6,
               "props": {
-                "value": "const n = builder.state.add('demoCount', 1);\nbuilder.state.set('demoMessage', `실행 성공 · ${n}회`);\nconsole.log('demoCount', n);",
+                "value": "const n = builder.state.add('demoCount', 1);\nbuilder.state.set('demoMessage', `실행 성공 · ${n}회`);\nconsole.log('demoCount', n); //밑에 디버그 콘솔에서",
                 "language": "javascript",
                 "readOnly": true
               },
