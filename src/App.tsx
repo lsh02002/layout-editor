@@ -2051,7 +2051,7 @@ const config = {
         };
         return createElement(
           "div",
-          null,
+          { style: component.contentStyle || {} },
           createElement(
             "h3",
             {
@@ -2172,6 +2172,7 @@ const config = {
                 props.variant === "warning" || props.variant === "light"
                   ? "#000"
                   : "#fff",
+              ...component.contentStyle,
             },
           },
           props.text,
@@ -2311,6 +2312,7 @@ const config = {
               borderRadius: 6,
               background,
               color,
+              ...component.contentStyle,
             },
           },
           createElement("span", null, props.message),
@@ -2488,4 +2490,3 @@ function App() {
 }
 
 export default App;
-
