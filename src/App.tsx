@@ -2051,7 +2051,7 @@ const config = {
         };
         return createElement(
           "div",
-          { style: component.contentStyle || {} },
+          { style: { ...component.contentStyle } },
           createElement(
             "h3",
             {
