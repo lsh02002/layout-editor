@@ -1,7 +1,7 @@
 {
   "version": 1,
   "templateType": "project",
-  "name": "새 프로젝트 템플릿",
+  "name": "계산기 프로젝트",
   "createdAt": "2026-09-25T01:04:56.967Z",
   "components": [
     {
