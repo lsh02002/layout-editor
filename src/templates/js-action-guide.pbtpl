@@ -1328,7 +1328,7 @@
               "type": "heading",
               "order": 1,
               "props": {
-                "text": "프레젠테이션 흐름도 JS Action으로 연결",
+                "text": "프레젠테이션 흐름도 JS Action으로 연결(프리젠테이션 앱)",
                 "level": 1
               },
               "layout": {
