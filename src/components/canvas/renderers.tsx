@@ -24,7 +24,7 @@ export function ButtonRenderer({
       type="button"
       className="btn btn-primary w-100"
       disabled={component.props.disabled ?? false}
-      style={component.contentStyle}
+      style={{ ...component.contentStyle }}
     >
       {component.props.title}
     </button>
@@ -46,7 +46,7 @@ export function ScrollToTopRenderer({
           behavior: "smooth",
         })
       }
-      style={component.contentStyle}
+      style={{ ...component.contentStyle }}
       disabled={component.props.disabled ?? false}
     >
       {component.props.title}
@@ -403,6 +403,7 @@ export function InputRenderer({
           })}
       placeholder={component.props.placeholder}
       name={component.props.name}
+      style={{ ...component.contentStyle }}
       disabled={component.props.disabled}
     />
   );
