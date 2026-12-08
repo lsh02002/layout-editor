@@ -167,10 +167,10 @@ export function QuillRenderer({
     `}</style>
       <div
         className="quill-renderer"
-        style={{
-          ...component.contentStyle,
+        style={{          
           pointerEvents: "none",
           wordBreak: "break-word",
+          ...component.contentStyle,
         }}
         dangerouslySetInnerHTML={{
           __html: isEmpty
@@ -193,13 +193,13 @@ export function ImageRenderer({
 
   return (
     <div
-      style={{
-        ...component.contentStyle,
+      style={{        
         width: "100%",
         height: "100%",
         minWidth: 0,
         minHeight: 0,
         overflow: "hidden",
+        ...component.contentStyle,
       }}
     >
       {imageUrl ? (
@@ -255,10 +255,10 @@ export function VideoRenderer({
           align-items-center
           justify-content-center
         "
-        style={{
-          ...component.contentStyle,
+        style={{          
           width: "100%",
           minHeight: 180,
+          ...component.contentStyle,
         }}
       >
         동영상 없음
@@ -274,13 +274,13 @@ export function VideoRenderer({
       muted={component.props.muted ?? false}
       loop={component.props.loop ?? false}
       playsInline
-      style={{
-        ...component.contentStyle,
+      style={{        
         display: "block",
         width: "100%",
         height: "auto",
         minHeight: 180,
         objectFit: "contain",
+        ...component.contentStyle,
       }}
     />
   );
@@ -301,13 +301,11 @@ export function LinkRenderer({
       href={href}
       target={openNewWindow ? "_blank" : undefined}
       rel={openNewWindow ? "noopener noreferrer" : undefined}
-      style={{
-        ...component.contentStyle,
+      style={{        
         display: "inline-block",
-
         pointerEvents: component.props.disabled ? "none" : "auto",
-
         opacity: component.props.disabled ? 0.5 : 1,
+        ...component.contentStyle,
       }}
     >
       {component.props.title || component.props.value || "링크"}
@@ -361,12 +359,12 @@ export function CodeEditorRenderer({
 }) {
   return (
     <div
-      style={{
-        ...component.contentStyle,
+      style={{        
         width: "100%",
         height: "100%",
         minWidth: 0,
         overflow: "hidden",
+        ...component.contentStyle,
         backgroundColor: "#1f2329",
       }}
     >
