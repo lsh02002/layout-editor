@@ -59,7 +59,7 @@ function CanvasDropZone({
 
   const isDragging = draggingIds.length > 0;
   const expanded = !previewMode && isActive;
-  const buttonExpanded = !previewMode && (hovered || isActive);
+  const buttonExpanded = !previewMode && hovered;
 
   // 기본 3px, 드래그 중에는 감지 영역 확장
   const hitSize = expanded ? 32 : isDragging ? 16 : 12;
