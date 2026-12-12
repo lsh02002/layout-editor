@@ -340,40 +340,44 @@ function EditComponentPanel({
               {editTab === "basic" &&
                 (draftComponent && updateDraftComponent ? (
                   <>
-                    {canEnableRts && (
-                      <div className="form-check px-3 mb-3">
-                        <input
-                          id="runtime-unit-enabled"
-                          type="checkbox"
-                          className="form-check-input"
-                          checked={draftComponent.runtimeUnit?.enabled === true}
-                          onChange={(event) => {
-                            const enabled = event.target.checked;
+                    <div className="form-check px-3 mb-3">
+                      {canEnableRts && (
+                        <>
+                          <input
+                            id="runtime-unit-enabled"
+                            type="checkbox"
+                            className="form-check-input"
+                            checked={
+                              draftComponent.runtimeUnit?.enabled === true
+                            }
+                            onChange={(event) => {
+                              const enabled = event.target.checked;
 
-                            updateDraftComponent((current) => ({
-                              ...current,
-                              runtimeUnit: enabled
-                                ? {
-                                    unitClass:
-                                      current.runtimeUnit?.unitClass ??
-                                      "knight",
-                                    team: current.runtimeUnit?.team ?? "blue",
-                                    ...current.runtimeUnit,
-                                    enabled: true,
-                                  }
-                                : undefined,
-                            }));
-                          }}
-                        />
+                              updateDraftComponent((current) => ({
+                                ...current,
+                                runtimeUnit: enabled
+                                  ? {
+                                      unitClass:
+                                        current.runtimeUnit?.unitClass ??
+                                        "knight",
+                                      team: current.runtimeUnit?.team ?? "blue",
+                                      ...current.runtimeUnit,
+                                      enabled: true,
+                                    }
+                                  : undefined,
+                              }));
+                            }}
+                          />
 
-                        <label
-                          htmlFor="runtime-unit-enabled"
-                          className="form-check-label"
-                        >
-                          Enable RTS Unit
-                        </label>
-                      </div>
-                    )}
+                          <label
+                            htmlFor="runtime-unit-enabled"
+                            className="form-check-label"
+                          >
+                            Enable RTS Unit
+                          </label>
+                        </>
+                      )}
+                    </div>
 
                     <EditBasicTab
                       key={`${draftComponent.id}-${editorSyncKey}`}
