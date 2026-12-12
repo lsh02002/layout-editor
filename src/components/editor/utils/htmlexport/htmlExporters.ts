@@ -1212,6 +1212,73 @@ export const exportVideoHtml: HtmlExporter = (component) => {
     </div>`;
 };
 
+export const exportYouTubeHtml: HtmlExporter = (component) => {
+  if (component.type !== "youtube") {
+    return "";
+  }
+
+  const {
+    wrapperStyle,
+    contentStyle,
+    componentId,
+    componentName,
+    wrapperClass,
+    positionParentAttr,
+  } = getExportMeta(component);
+
+  const url = component.props.url ?? "";
+
+  if (!url) {
+    return "";
+  }
+
+  const autoplay = component.props.autoplay ?? false;
+  const loop = component.props.loop ?? false;
+
+  function getYoutubeId(value: string): string | null {
+    try {
+      const parsed = new URL(value.trim());
+      const host = parsed.hostname.replace(/^www\./, "");
+      let id: string | null = null;
+
+      if (host === "youtu.be") {
+        id = parsed.pathname.split("/")[1];
+      } else if (host === "youtube.com" || host === "m.youtube.com") {
+        id = parsed.searchParams.get("v");
+
+        if (!id && /^\/(shorts|embed|live)\//.test(parsed.pathname)) {
+          id = parsed.pathname.split("/")[2];
+        }
+      }
+
+      return id && /^[a-zA-Z0-9_-]{11}$/.test(id) ? id : null;
+    } catch {
+      return null;
+    }
+  }
+
+  return `
+    <div
+      class="${wrapperClass}"
+      data-component-id="${componentId}"
+      data-component-type="youtube"
+      data-component-name="${componentName}"${positionParentAttr}
+      style="${escapeAttribute(wrapperStyle)}"
+    >
+      <iframe
+        src="https://www.youtube.com/embed/${getYoutubeId(url)}?autoplay=${autoplay ? 1 : 0}&loop=${loop ? 1 : 0}"
+        title="유튜브 ${url}"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+        loading="lazy"
+        width="100%"
+        height="100%"
+        style="${escapeAttribute(contentStyle)}"
+      ></iframe>
+    </div>`;
+};
+
 export const exportDividerHtml: HtmlExporter = (component) => {
   if (component.type !== "divider") {
     return "";
