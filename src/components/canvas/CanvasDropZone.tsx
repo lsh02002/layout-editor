@@ -188,7 +188,13 @@ function CanvasDropZone({
           transition:
             "background 120ms ease, width 120ms ease, height 120ms ease",
 
-          zIndex: 1,
+          zIndex: previewMode
+            ? undefined
+            : isActive || hovered
+              ? 100
+              : isDragging
+                ? 50
+                : undefined,
           pointerEvents: "auto",
         }}
       >
