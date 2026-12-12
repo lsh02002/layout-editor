@@ -585,7 +585,7 @@ export function YouTubeRenderer({
 }: {
   component: ComponentOf<"youtube">;
 }) {
-  const { url } = component.props;
+  const { url, autoplay, loop } = component.props;
 
   function getYoutubeId(value: string): string | null {
     try {
@@ -619,7 +619,7 @@ export function YouTubeRenderer({
       }}
     >
       <iframe
-        src={`https://www.youtube.com/embed/${getYoutubeId(url)}`}
+        src={`https://www.youtube.com/embed/${getYoutubeId(url)}?autoplay=${autoplay ? 1 : 0}&loop=${loop ? 1 : 0}`}
         title={`유튜브 ${url}`}
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerPolicy="strict-origin-when-cross-origin"
