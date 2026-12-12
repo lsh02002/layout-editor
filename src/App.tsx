@@ -46,6 +46,7 @@ import {
   SpacerRenderer,
   TextareaRenderer,
   VideoRenderer,
+  YouTubeRenderer,
 } from "./components/canvas/renderers";
 import {
   exportAlertHtml,
@@ -1291,6 +1292,81 @@ const config = {
           .filter(Boolean)
           .join(" ");
       },
+      exportHtml: exportVideoHtml,
+    },
+
+    youtube: {
+      label: "YouTube",
+      description: "유튜브 영상을 페이지에 삽입합니다.",
+      icon: PlaySquare,
+      supportsDisabled: true,
+
+      propsSchema: z.object({
+        url: z.string(),
+        autoplay: z.boolean().optional(),
+        loop: z.boolean().optional(),
+      }),
+
+      fields: {
+        url: {
+          type: "text",
+          label: "동영상 URL",
+          placeholder: "https://www.youtube.com/watch?v=...",
+        },
+        autoplay: {
+          type: "checkbox",
+          label: "자동 재생",
+        },
+        loop: {
+          type: "checkbox",
+          label: "반복 재생",
+        },
+      },
+
+      defaultProps: {
+        url: "",
+        autoplay: false,
+        loop: false,
+      },
+
+      createComponent: (id, props) => ({
+        id,
+        name: "YouTube",
+        type: "youtube" as const,
+        order: 0,
+        props,
+        contentStyle: {
+          width: "100%",
+          borderRadius: 8,
+        },
+      }),
+
+      editor: (context, fields) =>
+        createElement(RegistryFieldsEditor, {
+          ...context,
+          fields,
+        }),
+
+      canvas: (component) => {
+        if (component.type !== "youtube") {
+          return null;
+        }
+
+        return createElement(YouTubeRenderer, {
+          component,
+        });
+      },
+
+      getSearchText: (component) => {
+        if (component.type !== "youtube") {
+          return "";
+        }
+
+        return [component.name, component.props.url, "youtube", "유튜브"]
+          .filter(Boolean)
+          .join(" ");
+      },
+
       exportHtml: exportVideoHtml,
     },
 

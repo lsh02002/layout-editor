@@ -465,6 +465,16 @@ export interface ShapeComponent extends BaseComponent {
   };
 }
 
+export interface YouTubeComponent extends BaseComponent {
+  type: "youtube";
+
+  props: {
+    url: string;
+    autoplay?: boolean;
+    loop?: boolean;
+  };
+}
+
 export type LayoutComponent =
   | ButtonComponent
   | ScrollToTopButtonComponent
@@ -490,6 +500,7 @@ export type LayoutComponent =
   | AlertComponent
   | BadgeComponent
   | ShapeComponent
+  | YouTubeComponent
   | ContainerComponent;
 
 export type ChildrenComponent = Extract<
