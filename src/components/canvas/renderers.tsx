@@ -625,6 +625,8 @@ export function YouTubeRenderer({
         referrerPolicy="strict-origin-when-cross-origin"
         allowFullScreen
         loading="lazy"
+        width="100%"
+        height="100%"
       />
     </div>
   );
