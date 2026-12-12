@@ -228,6 +228,10 @@ function LayoutEditorStyles() {
           0 0 14px rgba(125, 211, 252, 0.45);
       }
 
+      [data-builder-canvas][data-preview-mode="false"] iframe {
+        pointer-events: none !important;
+      }
+
       @media (max-width: 767.98px) {
         .editor-side-panel {
           width: min(88vw, 340px);
