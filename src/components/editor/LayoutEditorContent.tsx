@@ -30,13 +30,17 @@ import { useSnapLayout } from "./hooks/useSnapLayout";
 import type { CanvasViewport, LeftPanelTab } from "../../types/types";
 import { usePositionParent } from "./hooks/usePositionParent";
 import ComponentPanel from "./componentpanel/ComponentPanel";
-import { findComponentRecursive } from "./utils/componentTree";
-import { useEditorConfig } from "../../context/usehooks";
+import {
+  findComponentRecursive,
+  updateComponentRecursive,
+} from "./utils/componentTree";
+import { useEditorConfig, useLogin } from "../../context/usehooks";
 import ComponentCodeModal from "./codeeditormodal/ComponentCodeModal";
 import { resetBuilderState } from "./utils/builderState";
 import BuilderConsolePanel from "./builderconsolepanel/BuilderConsolePanel";
 
 function LayoutEditorContent() {
+  const { editTab } = useLogin();
   const { components: componentRegistry } = useEditorConfig();
   const [previewMode, setPreviewMode] = useState(false);
 
@@ -316,6 +320,41 @@ function LayoutEditorContent() {
     [components],
   );
 
+  const primarySelectedId = selectedComponentIds.at(-1) ?? null;
+
+  const previewComponents = useMemo(() => {
+    if (
+      !primarySelectedId ||
+      selectedComponentIds.length !== 1 ||
+      editTab !== "style"
+    ) {
+      return components;
+    }
+
+    return updateComponentRecursive(
+      components,
+      primarySelectedId,
+      (component) => ({
+        ...component,
+        style: {
+          ...component.style,
+          ...editStyle,
+        },
+        contentStyle: {
+          ...component.contentStyle,
+          ...editContentStyle,
+        },
+      }),
+    );
+  }, [
+    primarySelectedId,
+    selectedComponentIds.length,
+    editTab,
+    components,
+    editStyle,
+    editContentStyle,
+  ]);
+
   const handleCreateNewProject = useCallback(() => {
     if (
       !confirm(
@@ -565,7 +604,7 @@ function LayoutEditorContent() {
           previewMode={previewMode}
           canvasWidth={canvasWidth}
           isMobile={isMobile}
-          components={components}
+          components={previewComponents}
           droppedIds={droppedIds}
           selectedComponentIds={selectedComponentIds}
           draggingIds={draggingIds}

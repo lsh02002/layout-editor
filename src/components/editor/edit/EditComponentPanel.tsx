@@ -87,6 +87,7 @@ type Props = {
     target: "style" | "contentStyle",
     key: keyof CSSProperties,
     value: CSSProperties[keyof CSSProperties],
+    recordHistory?: boolean,
   ) => void;
 
   onCustomCssApply: (customCss: string) => void;
@@ -393,7 +394,7 @@ function EditComponentPanel({
 
               {editTab === "style" && (
                 <EditStyleTab
-                  key={primarySelectedId}
+                  key={`${primarySelectedId}-${editorSyncKey}`}
                   editStyle={editStyle}
                   setEditStyle={setEditStyle}
                   editContentStyle={editContentStyle}
