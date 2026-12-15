@@ -31,7 +31,9 @@ import type { CanvasViewport, LeftPanelTab } from "../../types/types";
 import { usePositionParent } from "./hooks/usePositionParent";
 import ComponentPanel from "./componentpanel/ComponentPanel";
 import {
+  cloneComponents,
   findComponentRecursive,
+  insertComponentRecursive,
   updateComponentRecursive,
 } from "./utils/componentTree";
 import { useEditorConfig, useLogin } from "../../context/usehooks";
@@ -214,6 +216,42 @@ function LayoutEditorContent() {
       commitHistory,
       setSelectedComponentIds,
     });
+
+  const handleInsertTemplate = (template: TemplateItem) => {
+    if (!insertTarget) {
+      return;
+    }
+
+    if (!Array.isArray(template.components)) {
+      return;
+    }
+
+    const { parentId, index } = insertTarget;
+    const newComponents = cloneComponents(template.components);
+
+    if (newComponents.length === 0) {
+      return;
+    }
+
+    commitHistory((prev) => {
+      let next = prev;
+
+      newComponents.forEach((component, offset) => {
+        next = insertComponentRecursive(
+          next,
+          parentId,
+          index + offset,
+          component,
+        );
+      });
+
+      return next;
+    });
+
+    closeCreateModal();
+
+    setSelectedComponentIds(newComponents.map((component) => component.id));
+  };
 
   const { snapLayout } = useSnapLayout({
     snapEnabled,
@@ -694,6 +732,7 @@ function LayoutEditorContent() {
         setNewProps={setNewProps}
         onClose={closeCreateModal}
         onCreate={createComponent}
+        onInsertTemplate={handleInsertTemplate}
       />
       <EditComponentPanel
         components={components}

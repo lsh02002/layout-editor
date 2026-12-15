@@ -72,15 +72,16 @@ function TemplatePreviewListPanel({
 
   return (
     <div className="d-flex flex-column gap-3">
-      <div className="d-flex flex-wrap gap-2">
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))",
+          gap: 8,
+          width: "100%",
+        }}
+      >
         {templateFiles.map(({ name, data }) => (
-          <div
-            key={name}
-            style={{
-              width: 180,
-              flex: "0 0 180px",
-            }}
-          >
+          <div key={name} style={{ minWidth: 0 }}>
             <TemplatePreviewCard
               template={data}
               selected={selectedTemplateId === data.id}
