@@ -16,11 +16,21 @@ function EditColorStyleFields({
   return (
     <div className={colClassName}>
       <label className="form-label">{label}</label>
+
       <div className="input-group input-group-sm">
         <input
           type="color"
           className="form-control form-control-color"
+          value={/^#[0-9a-fA-F]{6}$/.test(value) ? value : "#000000"}
+          onChange={(event) => onChange(event.target.value)}
+          onBlur={onApply}
+        />
+
+        <input
+          type="text"
+          className="form-control"
           value={value}
+          placeholder="#000000"
           onChange={(event) => onChange(event.target.value)}
           onBlur={onApply}
         />
