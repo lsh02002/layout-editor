@@ -322,9 +322,9 @@ export default function ContentContainer({
         onDelete={() => onDelete(component.id)}
         onToolbarVisibleChange={setEditToolbarVisible}
         snapLayout={snapLayout}
-        style={{
-          ...component.style,
+        style={{          
           ...component.contentStyle,
+          ...component.style,
           transition: "opacity 120ms ease",
           outline:
             !previewMode && isSelected
