@@ -182,12 +182,7 @@ export default function ComponentCodeModal({
         tabIndex={-1}
       >
         {isDetailView ? (
-          <div
-            className="modal-dialog modal-xl modal-dialog-scrollable"
-            style={{
-              minWidth: "960px",
-            }}
-          >
+          <div className="modal-dialog modal-xl modal-dialog-scrollable">
             <div
               className="modal-content"
               style={{ minHeight: "900px", height: "100%" }}
@@ -356,12 +351,7 @@ export default function ComponentCodeModal({
             </div>
           </div>
         ) : (
-          <div
-            className="modal-dialog modal-xl modal-dialog-scrollable"
-            style={{
-              minWidth: "960px",
-            }}
-          >
+          <div className="modal-dialog modal-xl modal-dialog-scrollable">
             <div className="modal-content" style={{ minHeight: "900px" }}>
               <div className="modal-header">
                 <div>
