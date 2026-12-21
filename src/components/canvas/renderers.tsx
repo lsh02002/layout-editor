@@ -2,7 +2,7 @@ import type { JSX } from "react";
 import ImageGallery from "../editor/utils/ImageGallery";
 import ImageSlider from "../editor/utils/ImageSlider";
 import CodeEditor from "../editor/utils/codeEditor";
-import { getLinkHref } from "../editor/utils/linkUtils";
+import { getLinkHref, getStoreLogoHref } from "../editor/utils/linkUtils";
 import { FAKE_IMAGE_URL } from "../../data/data";
 import type { CanvasComponent, ShapeType } from "../../types/types";
 import { getShapePoints } from "../editor/utils/shape";
@@ -218,6 +218,59 @@ export function ImageRenderer({
         <div className="text-secondary">이미지 없음</div>
       )}
     </div>
+  );
+}
+
+export function StoreLogoRenderer({
+  component,
+}: {
+  component: ComponentOf<"storeLogo">;
+}) {
+  const { logoUrl, text, homeUrl } = component.props;
+
+  return (
+    <a
+      href={getStoreLogoHref(homeUrl)}
+      aria-label={`${text || "쇼핑몰"} 홈으로 이동`}
+      onClick={(event) => {
+        // 디자인 편집 중에는 페이지 이동 방지
+        if (
+          event.currentTarget.closest(
+            '[data-builder-canvas][data-preview-mode="false"]',
+          )
+        ) {
+          event.preventDefault();
+        }
+      }}
+      style={{
+        width: "100%",
+        height: "100%",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        textDecoration: "none",
+        color: "inherit",
+        fontSize: 24,
+        fontWeight: 700,
+        ...component.contentStyle,
+      }}
+    >
+      {logoUrl?.trim() ? (
+        <img
+          src={logoUrl.trim()}
+          alt={text || "쇼핑몰 로고"}
+          draggable={false}
+          style={{
+            display: "block",
+            width: "100%",
+            height: "100%",
+            objectFit: "contain",
+          }}
+        />
+      ) : (
+        <span>{text || "SHOP LOGO"}</span>
+      )}
+    </a>
   );
 }
 

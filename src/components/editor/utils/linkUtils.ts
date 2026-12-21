@@ -21,3 +21,16 @@ export const getLinkHref = (
       return /^https?:\/\//i.test(value) ? value : `https://${value}`;
   }
 };
+
+export const getStoreLogoHref = (homeUrl?: string): string => {
+  const url = homeUrl?.trim() || "/";
+
+  if (
+    /^https?:\/\//i.test(url) ||
+    (url.startsWith("/") && !url.startsWith("//") && !/[\r\n\t\\]/.test(url))
+  ) {
+    return url;
+  }
+
+  return "/";
+};

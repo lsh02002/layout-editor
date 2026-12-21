@@ -16,6 +16,7 @@ import {
   MoveVertical,
   PlaySquare,
   ShapesIcon,
+  Store,
   TextQuote,
 } from "lucide-react";
 import { z } from "zod";
@@ -44,6 +45,7 @@ import {
   SelectRenderer,
   ShapeRenderer,
   SpacerRenderer,
+  StoreLogoRenderer,
   TextareaRenderer,
   VideoRenderer,
   YouTubeRenderer,
@@ -72,6 +74,7 @@ import {
   exportSelectHtml,
   exportShapeHtml,
   exportSpacerHtml,
+  exportStoreLogoHtml,
   exportTextareaHtml,
   exportVideoHtml,
   exportYouTubeHtml,
@@ -571,6 +574,113 @@ const config = {
       },
 
       exportHtml: exportFormHtml,
+    },
+
+    storeLogo: {
+      label: "Store Logo",
+      description: "쇼핑몰 로고",
+      icon: Store,
+
+      supportsDisabled: false,
+
+      propsSchema: z.object({
+        logoUrl: z.string(),
+        text: z.string(),
+        homeUrl: z.string(),
+      }),
+
+      fields: {
+        logoUrl: {
+          type: "text",
+          label: "로고 이미지 URL",
+          placeholder: "https://example.com/logo.png",
+        },
+
+        text: {
+          type: "text",
+          label: "쇼핑몰 이름",
+          placeholder: "SHOP LOGO",
+        },
+
+        homeUrl: {
+          type: "text",
+          label: "홈페이지 이동 주소",
+          placeholder: "/",
+        },
+      },
+
+      defaultProps: {
+        logoUrl: "",
+        text: "SHOP LOGO",
+        homeUrl: "",
+      },
+
+      createComponent: (id, props) => ({
+        id,
+        name: "Store Logo",
+        type: "storeLogo" as const,
+        order: 0,
+        props,
+
+        layout: {
+          widthMode: "fixed",
+          width: 160,
+          widthUnit: "px",
+
+          heightMode: "fixed",
+          height: 48,
+          heightUnit: "px",
+        },
+
+        style: {},
+
+        contentStyle: {
+          fontSize: 24,
+          fontWeight: 700,
+          color: "#212529",
+        },
+      }),
+
+      editor: (context, fields) =>
+        createElement(RegistryFieldsEditor, {
+          ...context,
+          fields,
+        }),
+
+      canvas: (component) => {
+        if (component.type !== "storeLogo") {
+          return null;
+        }
+
+        return createElement(StoreLogoRenderer, {
+          component,
+        });
+      },
+
+      getSearchText: (component) => {
+        if (component.type !== "storeLogo") {
+          return "";
+        }
+
+        return [
+          component.name,
+          component.props.text,
+          "storeLogo",
+          "logo",
+          "쇼핑몰",
+          "로고",
+        ].join(" ");
+      },
+
+      getDisplayName: (component) => {
+        if (component.type !== "storeLogo") {
+          return "";
+        }
+
+        return component.name?.trim() || "Store Logo";
+      },
+
+      exportHtml: exportStoreLogoHtml,
     },
 
     heading: {
@@ -2567,4 +2677,3 @@ function App() {
 }
 
 export default App;
-

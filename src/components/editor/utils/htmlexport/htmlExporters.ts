@@ -7,7 +7,7 @@ import type {
 import type { HtmlExporter } from "./htmlExportTypes";
 import { compressImageUrl } from "../projectUtils";
 import { highlightCode, normalizeCodeLanguage } from "../codeHighlight";
-import { getLinkHref } from "../linkUtils";
+import { getLinkHref, getStoreLogoHref } from "../linkUtils";
 import { resolveHeight, resolveSize, resolveWidth } from "../layoutSize";
 import { getShapePoints } from "../shape";
 
@@ -568,6 +568,68 @@ export const exportImageHtml: HtmlExporter = async (component) => {
         )}"
       />
     </div>`;
+};
+
+export const exportStoreLogoHtml: HtmlExporter = (component) => {
+  if (component.type !== "storeLogo") {
+    return "";
+  }
+
+  const {
+    wrapperStyle,
+    contentStyle,
+    componentId,
+    componentName,
+    wrapperClass,
+    positionParentAttr,
+  } = getExportMeta(component);
+
+  const { logoUrl, text, homeUrl } = component.props;
+
+  const logoContent = logoUrl?.trim()
+    ? `
+      <img
+        src="${escapeAttribute(logoUrl.trim())}"
+        alt="${escapeAttribute(text || "쇼핑몰 로고")}"
+        style="
+          display:block;
+          width:100%;
+          height:100%;
+          object-fit:contain;
+        "
+      />
+    `
+    : `<span>${escapeHtml(text || "SHOP LOGO")}</span>`;
+
+  return `
+    <div
+      class="${wrapperClass}"
+      data-component-id="${componentId}"
+      data-component-type="storeLogo"
+      data-component-name="${componentName}"${positionParentAttr}
+      style="${escapeAttribute(wrapperStyle)}"
+    >
+      <a
+        href="${escapeAttribute(getStoreLogoHref(homeUrl))}"
+        style="${escapeAttribute(
+          [
+            "width:100%",
+            "height:100%",
+            "display:flex",
+            "align-items:center",
+            "justify-content:center",
+            "text-decoration:none",
+            "color:inherit",
+            "font-size:24px",
+            "font-weight:700",
+            contentStyle,
+          ].join(";"),
+        )}"
+      >
+        ${logoContent}
+      </a>
+    </div>
+  `;
 };
 
 export const exportImageGalleryHtml: HtmlExporter = (component) => {
