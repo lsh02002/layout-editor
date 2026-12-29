@@ -37,6 +37,7 @@ import {
   ImageGalleryRenderer,
   ImageRenderer,
   ImageSliderRenderer,
+  ImageSwiperSliderRenderer,
   InputRenderer,
   LinkRenderer,
   QuillRenderer,
@@ -1327,6 +1328,108 @@ const config = {
           "슬라이더",
         ].join(" ");
       },
+      exportHtml: exportImageSliderHtml,
+    },
+
+    imageSwiperSlider: {
+      label: "Image Swiper Slider",
+      description: "터치 및 드래그를 지원하는 이미지 슬라이더",
+      icon: Images,
+      supportsDisabled: true,
+
+      propsSchema: z.object({
+        urls: z.array(z.string()),
+        autoplay: z.boolean().optional(),
+        interval: z.number().finite().positive().optional(),
+        showArrows: z.boolean().optional(),
+        showDots: z.boolean().optional(),
+        loop: z.boolean().optional(),
+      }),
+
+      fields: {
+        autoplay: {
+          type: "checkbox",
+          label: "자동 재생",
+        },
+
+        interval: {
+          type: "number",
+          label: "재생 간격(ms)",
+          min: 500,
+        },
+
+        showArrows: {
+          type: "checkbox",
+          label: "화살표 표시",
+        },
+
+        showDots: {
+          type: "checkbox",
+          label: "인디케이터 표시",
+        },
+
+        loop: {
+          type: "checkbox",
+          label: "반복 재생",
+        },
+      },
+
+      defaultProps: {
+        urls: [...FAKE_IMAGE_SLIDER_URLS],
+        autoplay: true,
+        interval: 3000,
+        showArrows: true,
+        showDots: true,
+        loop: true,
+      },
+
+      createComponent: (id, props) => ({
+        id,
+        name: "Image Swiper Slider",
+        type: "imageSwiperSlider" as const,
+        order: 0,
+        props,
+
+        layout: {
+          widthMode: "fill",
+          heightMode: "fixed",
+          height: 320,
+        },
+
+        style: {
+          width: "100%",
+        },
+
+        contentStyle: {},
+      }),
+
+      editor: (context) => createElement(ImageSliderEditor, context),
+
+      canvas: (component) => {
+        if (component.type !== "imageSwiperSlider") {
+          return null;
+        }
+
+        return createElement(ImageSwiperSliderRenderer, { component });
+      },
+
+      getSearchText: (component) => {
+        if (component.type !== "imageSwiperSlider") {
+          return "";
+        }
+
+        return [
+          component.name,
+          ...component.props.urls,
+          "swiper",
+          "slider",
+          "carousel",
+          "이미지",
+          "스와이퍼",
+          "슬라이더",
+        ].join(" ");
+      },
+
       exportHtml: exportImageSliderHtml,
     },
 

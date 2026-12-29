@@ -397,6 +397,12 @@ export interface ImageSliderComponent extends BaseComponent {
   };
 }
 
+export interface ImageSwiperSliderComponent extends BaseComponent {
+  type: "imageSwiperSlider";
+
+  props: ImageSliderComponent["props"];
+}
+
 export interface CardComponent extends BaseComponent {
   type: "card";
 
@@ -507,6 +513,7 @@ export type LayoutComponent =
   | CodeEditorComponent
   | ImageGalleryComponent
   | ImageSliderComponent
+  | ImageSwiperSliderComponent
   | CardComponent
   | AlertComponent
   | BadgeComponent

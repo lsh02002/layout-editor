@@ -717,7 +717,10 @@ export const exportImageGalleryHtml: HtmlExporter = (component) => {
 };
 
 export const exportImageSliderHtml: HtmlExporter = (component) => {
-  if (component.type !== "imageSlider") {
+  if (
+    component.type !== "imageSlider" &&
+    component.type !== "imageSwiperSlider"
+  ) {
     return "";
   }
 
@@ -736,7 +739,7 @@ export const exportImageSliderHtml: HtmlExporter = (component) => {
       <div
         class="${wrapperClass}"
         data-component-id="${componentId}"
-        data-component-type="imageSlider"
+        data-component-type="${component.type}"
         data-component-name="${componentName}"${positionParentAttr}
         style="${escapeAttribute(wrapperStyle)}"
       ></div>
