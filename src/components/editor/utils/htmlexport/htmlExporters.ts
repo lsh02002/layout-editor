@@ -1063,18 +1063,17 @@ export const exportImageSliderHtml: HtmlExporter = (component) => {
               return;
             }
 
-            transitionEnabled =
-              true;
+            const nextIndex = Math.max(
+              currentIndex - 1,
+              0
+            );
 
-            if (canLoop) {
-              currentIndex -= 1;
-            } else {
-              currentIndex =
-                Math.max(
-                  currentIndex - 1,
-                  0
-                );
+            if (nextIndex === currentIndex) {
+              return;
             }
+
+            transitionEnabled = true;
+            currentIndex = nextIndex;
 
             render();
           };
@@ -1084,18 +1083,21 @@ export const exportImageSliderHtml: HtmlExporter = (component) => {
               return;
             }
 
-            transitionEnabled =
-              true;
+            const maxIndex = canLoop
+              ? count + 1
+              : count - 1;
 
-            if (canLoop) {
-              currentIndex += 1;
-            } else {
-              currentIndex =
-                Math.min(
-                  currentIndex + 1,
-                  count - 1
-                );
+            const nextIndex = Math.min(
+              currentIndex + 1,
+              maxIndex
+            );
+
+            if (nextIndex === currentIndex) {
+              return;
             }
+
+            transitionEnabled = true;
+            currentIndex = nextIndex;
 
             render();
           };
