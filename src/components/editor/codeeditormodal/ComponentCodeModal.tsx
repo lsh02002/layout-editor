@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, useCallback } from "react";
 import { isLayoutContainer, type LayoutComponent } from "../../../types/types";
 import CodeEditor from "../utils/codeEditor";
 import {
@@ -78,55 +78,64 @@ export default function ComponentCodeModal({
     [codeComponents, primarySelectedId],
   );
 
-  const addJsAction = (componentId: string) => {
-    if (!componentId) {
-      return;
-    }
+  const addJsAction = useCallback(
+    (componentId: string) => {
+      if (!componentId) {
+        return;
+      }
 
-    setComponents((current) =>
-      updateComponentRecursive(current, componentId, (component) => ({
-        ...component,
-        jsActions: [
-          ...(component.jsActions ?? []),
-          {
-            id: crypto.randomUUID(),
-            event: "click",
-            code: "",
-            enabled: true,
-            stopPropagation: false,
-            preventDefault: false,
-          },
-        ],
-      })),
-    );
-  };
+      setComponents((current) =>
+        updateComponentRecursive(current, componentId, (component) => ({
+          ...component,
+          jsActions: [
+            ...(component.jsActions ?? []),
+            {
+              id: crypto.randomUUID(),
+              event: "click",
+              code: "",
+              enabled: true,
+              stopPropagation: false,
+              preventDefault: false,
+            },
+          ],
+        })),
+      );
+    },
+    [setComponents],
+  );
 
-  const removeJsAction = (componentId: string, actionId: string) => {
-    setComponents((current) =>
-      updateComponentRecursive(current, componentId, (component) => ({
-        ...component,
-        jsActions: component.jsActions?.filter(
-          (action) => action.id !== actionId,
-        ),
-      })),
-    );
-  };
+  const removeJsAction = useCallback(
+    (componentId: string, actionId: string) => {
+      setComponents((current) =>
+        updateComponentRecursive(current, componentId, (component) => ({
+          ...component,
+          jsActions: component.jsActions?.filter(
+            (action) => action.id !== actionId,
+          ),
+        })),
+      );
+    },
+    [setComponents],
+  );
 
-  const updateCode = (componentId: string, actionId: string, code: string) => {
-    setComponents((current) =>
-      updateComponentRecursive(current, componentId, (component) => ({
-        ...component,
-        jsActions: component.jsActions?.map((action) =>
-          action.id === actionId
-            ? {
-                ...action,
-                code,
-              }
-            : action,
-        ),
-      })),
-    );
-  };
+  const updateCode = useCallback(
+    (componentId: string, actionId: string, code: string) => {
+      setComponents((current) =>
+        updateComponentRecursive(current, componentId, (component) => ({
+          ...component,
+          jsActions: component.jsActions?.map((action) =>
+            action.id === actionId
+              ? {
+                  ...action,
+                  code,
+                }
+              : action,
+          ),
+        })),
+      );
+    },
+    [setComponents],
+  );
 
   const findRootSlide = (
     components: LayoutComponent[],
