@@ -8,7 +8,7 @@ import { javascript } from "@codemirror/lang-javascript";
 import { json } from "@codemirror/lang-json";
 
 import { syntaxHighlighting, type LanguageSupport } from "@codemirror/language";
-
+import { memo } from "react";
 import { EditorView } from "@codemirror/view";
 
 import { codeHighlight, type CodeLanguage } from "./codeHighlight";
@@ -128,4 +128,4 @@ function CodeEditor({
   );
 }
 
-export default CodeEditor;
+export default memo(CodeEditor);
